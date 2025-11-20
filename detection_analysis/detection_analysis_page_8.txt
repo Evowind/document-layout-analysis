@@ -1,0 +1,26 @@
+ANALYSE COMPLÈTE DE DÉTECTION - PAGE 8
+============================================================
+
+Image analysée: np_guerreillustree_191812_08.jpg
+Fichier Excel: guerre_illustree/data/191812/191812.xlsx
+Fichier XML: np_guerreillustree_191812_08.xml
+
+VÉRITÉ TERRAIN:
+- Excel: 3 images
+- XML: 3 illustrations
+- Détails Excel:
+  1. Photo 01: La foule autours du monument commémoratif de la reine Victoria devant le palais Buckingham
+  2. Photo 02: Le roi et la reine au balcon du palais Buckingham répondent aux acclamations de la foule
+  3. Photo 03: Une autre scène aux abords du palais Buckingham
+
+DÉTECTION AUTOMATIQUE:
+- Nombre d'images détectées: 3
+- Seuil d'entropie utilisé: 5.672
+
+MÉTRIQUES DE PERFORMANCE:
+- Vrais positifs: 0
+- Faux positifs: 3
+- Faux négatifs: 3
+- Précision: 0.000
+- Rappel: 0.000
+- F1-Score: 0.000

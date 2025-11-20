@@ -1,0 +1,26 @@
+ANALYSE COMPLÈTE DE DÉTECTION - PAGE 20
+============================================================
+
+Image analysée: np_guerreillustree_191812_20.jpg
+Fichier Excel: guerre_illustree/data/191812/191812.xlsx
+Fichier XML: np_guerreillustree_191812_20.xml
+
+VÉRITÉ TERRAIN:
+- Excel: 3 images
+- XML: 3 illustrations
+- Détails Excel:
+  1. Photo 01: Dans la cathédrale de Douai. Les tuyaux de l'orgue et les statues et ornements de métal avaient été empilés pour être emportés et le tronc des pauvres même avec été forcé et vidé.
+  2. Photo 02: Flambeaux d'église liés ensemble pour être emportés par les Allemands qui dans leur retraite précipitée, ont dû abandonner
+  3. Photo 03: Exemple typique d'humour germanique: da devise "Gott mit uns" crayonnée sur un lit d'une chambre dévalisée
+
+DÉTECTION AUTOMATIQUE:
+- Nombre d'images détectées: 2
+- Seuil d'entropie utilisé: 5.718
+
+MÉTRIQUES DE PERFORMANCE:
+- Vrais positifs: 1
+- Faux positifs: 1
+- Faux négatifs: 2
+- Précision: 0.500
+- Rappel: 0.333
+- F1-Score: 0.400

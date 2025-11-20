@@ -1,0 +1,5 @@
+opencv-python==4.7.0.72
+layoutparser==0.0.11
+pytesseract==0.3.10
+numpy==1.24.3
+matplotlib==3.7.1

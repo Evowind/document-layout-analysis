@@ -1,0 +1,24 @@
+ANALYSE COMPLÈTE DE DÉTECTION - PAGE 12
+============================================================
+
+Image analysée: np_guerreillustree_191812_12.jpg
+Fichier Excel: guerre_illustree/data/191812/191812.xlsx
+Fichier XML: np_guerreillustree_191812_12.xml
+
+VÉRITÉ TERRAIN:
+- Excel: 1 images
+- XML: 4 illustrations
+- Détails Excel:
+  1. Photo 01: Comment la 46ème division a passé le canal Saint-Quentin
+
+DÉTECTION AUTOMATIQUE:
+- Nombre d'images détectées: 1
+- Seuil d'entropie utilisé: 6.154
+
+MÉTRIQUES DE PERFORMANCE:
+- Vrais positifs: 1
+- Faux positifs: 0
+- Faux négatifs: 3
+- Précision: 1.000
+- Rappel: 0.250
+- F1-Score: 0.400

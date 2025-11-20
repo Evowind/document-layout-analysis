@@ -1,0 +1,21 @@
+{
+    "page_number": 20,
+    "statistics": {
+        "correct_associations": 1,
+        "incorrect_associations": 0,
+        "missing_associations": 2,
+        "total_gt_associations": 3,
+        "total_detected_associations": 1,
+        "precision": 1.0,
+        "recall": 0.3333333333333333,
+        "f1_score": 0.5
+    },
+    "correct_count": 1,
+    "incorrect_count": 0,
+    "missing_count": 2,
+    "ground_truth_associations": {
+        "1": "Dans la cathédrale de Douai. Les tuyaux de l'orgue et les statues et ornements de métal avaient été empilés pour être emportés et le tronc des pauvres même avec été forcé et vidé.",
+        "2": "Flambeaux d'église liés ensemble pour être emportés par les Allemands qui dans leur retraite précipitée, ont dû abandonner",
+        "3": "Exemple typique d'humour germanique: da devise \"Gott mit uns\" crayonnée sur un lit d'une chambre dévalisée"
+    }
+}
