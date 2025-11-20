@@ -45,3 +45,94 @@ Le pipeline se compose de **sept étapes principales** :
   - Détection de texte avec **Tesseract OCR**
   - Suppression du texte via **inpainting TELEA** (OpenCV)
 - Objectif : **réduire l’influence du texte imprimé** sur les mesures d’entropie dans les blocs mixtes.
+
+## Résultats Graphiques
+
+Les performances du pipeline sont illustrées par des graphiques et tableaux permettant une visualisation rapide des associations et de la qualité de détection.
+
+### 1. Page 20
+
+**Comparaison détection vs vérité terrain :**
+
+| Catégorie             | Nombre |
+| --------------------- | ------ |
+| Images vérité terrain | 3      |
+| Images détectées      | 2      |
+| Vrais positifs (TP)   | 1      |
+| Faux positifs (FP)    | 1      |
+| Faux négatifs (FN)    | 2      |
+
+**Métriques :**
+
+* Précision : 0.500
+* Rappel : 0.333
+* F1-Score : 0.400
+
+**Visualisation : Détection vs Vérité Terrain**
+
+```
+Vérité Terrain : █ █ █
+Détection      : █ █
+TP             : █
+FP             : █
+FN             : █ █
+```
+
+**Associations correctes :**
+
+* Image : `block_2_x452_y2216_w2708_h1791_image.jpg`
+* Légende : `block_1_x395_y4084_w2807_h313_legende.jpg`
+* Similarité texte : 0.356
+
+**Associations manquées :**
+
+1. Photo 2 : *Flambeaux d’église…*
+2. Photo 3 : *Exemple typique d’humour germanique…*
+
+---
+
+### 2. Page 8
+
+| Catégorie             | Nombre |
+| --------------------- | ------ |
+| Images vérité terrain | 3      |
+| Images détectées      | 3      |
+| Vrais positifs (TP)   | 0      |
+| Faux positifs (FP)    | 3      |
+| Faux négatifs (FN)    | 3      |
+
+**Métriques :**
+
+* Précision : 0.000
+* Rappel : 0.000
+* F1-Score : 0.000
+
+**Visualisation : Détection vs Vérité Terrain**
+
+```
+Vérité Terrain : █ █ █
+Détection      : █ █ █
+TP             : 
+FP             : █ █ █
+FN             : █ █ █
+```
+
+---
+
+### 3. Histogramme global des performances
+
+On peut résumer la précision, le rappel et le F1-score par page sous forme d’un histogramme simple :
+
+```
+Page       Précision  Rappel  F1-Score
+20         ████       ██      ███
+8          -          -       -
+```
+
+*(Chaque bloc █ représente 0.1 unité)*
+
+---
+
+L’image [comparison_detection_vs_ground_truth.png](detection_legend_analysis/comparison_detection_vs_ground_truth.png) fournit une visualisation d'une page
+
+---
